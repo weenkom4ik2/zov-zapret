@@ -1,5 +1,5 @@
 @echo off
-set "LOCAL_VERSION=1.9.8c"
+set "LOCAL_VERSION=1.9.8d"
 
 :: External commands
 if "%~1"=="status_zapret" (
@@ -16,7 +16,6 @@ if "%~1"=="check_updates" (
             call :service_check_updates soft
         )
     )
-
     exit /b
 )
 
@@ -46,47 +45,50 @@ if "%1"=="admin" (
 setlocal EnableDelayedExpansion
 :menu
 cls
+chcp 65001 >nul
+call :newyear_midnight_check
 call :ipset_switch_status
 call :game_switch_status
 call :check_updates_switch_status
 
 set "menu_choice=null"
-color 4
-mode con: cols=80 lines=35
-echo =========  ZOV ZAPRET  =========
+mode con: cols=90 lines=42
+
+:: New Year decoration
+call :xmas_snow
+call :xmas_garland
+
 echo.
-echo =========  v!LOCAL_VERSION!  =========
-echo 1. Install Service
-echo 2. Remove Services
-echo ===========================
-echo 3. Check Status
-echo 4. Run Diagnostics
-echo 5. Check Updates
-echo ===========================
-echo 6. Switch Check Updates (%CheckUpdatesStatus%)
-echo 7. Switch Game Filter (%GameFilterStatus%)
-echo 8. Switch ipset (%IPsetStatus%)
-echo 9. Update ipset list
-echo ===========================
-echo 10. Run Tests
-echo 11. Restart Zapret Service
-echo 12. Open lists folder
-echo 13. Credits
-echo 14. FLC (Fast Language Changer) [TESTING]
-echo 15. Source Opener
-echo 16. Roblox Thumbnail Fixer Tool
-echo 17. VDV Panel
-echo 18. Configs Editor
-echo 0. Exit
+echo   ================================================================
+echo     *  *  *   Z O V   Z A P R E T   -   N E W   Y E A R   *  *  *
+echo   ================================================================
 echo.
-echo WARNING. Some extra functions (14, 16, 17, 18) can be bugged.
-echo You can open them manually:
-echo   FLC      -^> utils\FLC\FLC.bat
-echo   Source   -^> source_opener.bat
-echo   Roblox   -^> RobloxThumbnailFixer.bat
-echo   Configs  -^> utils\configsEditor.bat
+call :xmas_version
 echo.
-set /p menu_choice=Enter choice (0-18):  
+echo   ================================================================
+echo     1. Install Service              ^| 10. Run Tests
+echo     2. Remove Services              ^| 11. Restart Zapret Service
+echo   ----------------------------------------------------------------
+echo     3. Check Status                 ^| 12. Open lists folder
+echo     4. Run Diagnostics              ^| 13. Credits
+echo     5. Check Updates                ^| 14. FLC (Fast Language Changer) [TESTING]
+echo   ----------------------------------------------------------------
+echo     6. Switch Check Updates (%CheckUpdatesStatus%)
+echo     7. Switch Game Filter (%GameFilterStatus%)
+echo     8. Switch ipset (%IPsetStatus%)
+echo     9. Update ipset list
+echo   ================================================================
+echo     15. Source Opener
+echo     16. Roblox Thumbnail Fixer Tool
+echo     17. VDV Panel
+echo     18. Configs Editor
+echo   ----------------------------------------------------------------
+echo     0. Exit
+echo   ================================================================
+echo.
+call :xmas_warning
+echo.
+set /p menu_choice=  Enter choice (0-18): 
 
 if "%menu_choice%"=="1" goto service_install
 if "%menu_choice%"=="2" goto service_remove
@@ -128,7 +130,6 @@ exit /b
 
 :: VDV ========================
 :vdv
-chcp 437 >nul
 cls
 color 1
 if exist "%~dp0source\VDV.mp3" (
@@ -179,7 +180,6 @@ if "%prank_choice%"=="13" goto prank_diet
 if "%prank_choice%"=="14" goto prank_parachute
 if "%prank_choice%"=="15" goto prank_loyalty
 if "%prank_choice%"=="0" (
-    chcp 65001 >nul
     color 4
     goto menu
 )
@@ -189,7 +189,6 @@ goto vdv
 :: --- Prank handlers ---
 
 :prank_anthem
-chcp 437 >nul
 cls
 echo Playing VDV Song...
 if exist "%~dp0source\VDV.mp3" (
@@ -202,7 +201,6 @@ pause
 goto vdv
 
 :prank_rank
-chcp 437 >nul
 cls
 echo Calculating VDV rank...
 timeout /t 1 >nul
@@ -212,7 +210,6 @@ pause
 goto vdv
 
 :prank_zov
-chcp 437 >nul
 cls
 echo Generating ZOV sequence...
 for /l %%i in (1,1,5) do (
@@ -224,7 +221,6 @@ pause
 goto vdv
 
 :prank_commander
-chcp 437 >nul
 cls
 echo Calling VDV Commander...
 timeout /t 2 >nul
@@ -234,7 +230,6 @@ pause
 goto vdv
 
 :prank_jump
-chcp 437 >nul
 cls
 echo Preparing airborne jump...
 for /l %%i in (3,-1,1) do (
@@ -248,7 +243,6 @@ pause
 goto vdv
 
 :prank_map
-chcp 437 >nul
 cls
 echo Loading Russia map...
 timeout /t 1 >nul
@@ -259,7 +253,6 @@ pause
 goto vdv
 
 :prank_patriot
-chcp 437 >nul
 cls
 echo Activating PATRIOT MODE...
 timeout /t 1 >nul
@@ -270,7 +263,6 @@ pause
 goto vdv
 
 :prank_stats
-chcp 437 >nul
 cls
 echo ===== MOTHERLAND STATS =====
 echo Citizens: 146,000,000
@@ -282,7 +274,6 @@ pause
 goto vdv
 
 :prank_border
-chcp 437 >nul
 cls
 echo Defending the border...
 timeout /t 2 >nul
@@ -293,7 +284,6 @@ pause
 goto vdv
 
 :prank_spetsnaz
-chcp 437 >nul
 cls
 echo Starting Spetsnaz training...
 timeout /t 1 >nul
@@ -307,7 +297,6 @@ pause
 goto vdv
 
 :prank_document
-chcp 437 >nul
 cls
 echo Decrypting secret VDV document...
 timeout /t 2 >nul
@@ -320,7 +309,6 @@ pause
 goto vdv
 
 :prank_send
-chcp 437 >nul
 cls
 echo Sending ZOV to friend...
 timeout /t 1 >nul
@@ -330,7 +318,6 @@ pause
 goto vdv
 
 :prank_diet
-chcp 437 >nul
 cls
 echo ===== VDV DIET PLAN =====
 echo Breakfast: Buckwheat + ZOV
@@ -342,7 +329,6 @@ pause
 goto vdv
 
 :prank_parachute
-chcp 437 >nul
 cls
 echo Checking parachute...
 timeout /t 1 >nul
@@ -354,7 +340,6 @@ pause
 goto vdv
 
 :prank_loyalty
-chcp 437 >nul
 cls
 echo Running Motherland Loyalty Test...
 timeout /t 1 >nul
@@ -371,11 +356,12 @@ goto vdv
 
 :: CREDITS ==========================
 :credits_zov
-chcp 65001 >nul
 cls
+call :xmas_garland
 echo.
-echo =========  ZOV ZAPRET  =========
-echo =========   CREDITS    =========
+echo   ================================================================
+echo     *  *  *   Z O V   Z A P R E T   -   C R E D I T S   *  *  *
+echo   ================================================================
 echo.
 echo Original Zapret belongs to Flowseal (https://github.com/Flowseal)
 echo Zov Zapret belongs to Weenkom4ik (https://github.com/weenkom4ik2)
@@ -426,7 +412,6 @@ goto menu
 
 :: RESTART SERVICE =====================
 :service_restart
-chcp 437 > nul
 cls
 
 sc query "zapret" >nul 2>&1
@@ -453,7 +438,6 @@ goto menu
 :: STATUS ==============================
 :service_status
 cls
-chcp 437 > nul
 
 sc query "zapret" >nul 2>&1
 if !errorlevel!==0 (
@@ -506,7 +490,6 @@ exit /b
 :: REMOVE ==============================
 :service_remove
 cls
-chcp 65001 > nul
 
 set SRVCNAME=zapret
 sc query "!SRVCNAME!" >nul 2>&1
@@ -541,7 +524,6 @@ goto menu
 :: INSTALL =============================
 :service_install
 cls
-chcp 65001 > nul
 
 :: Main
 cd /d "%~dp0"
@@ -676,7 +658,6 @@ goto menu
 
 :: CHECK UPDATES =======================
 :service_check_updates
-chcp 437 > nul
 cls
 
 set "GITHUB_VERSION_URL=https://raw.githubusercontent.com/weenkom4ik2/zov-zapret/main/.service/version.txt"
@@ -721,7 +702,6 @@ goto menu
 
 :: DIAGNOSTICS =========================
 :service_diagnostics
-chcp 437 > nul
 cls
 
 sc query BFE | findstr /I "RUNNING" > nul
@@ -1006,7 +986,6 @@ goto menu
 
 :: GAME SWITCH ========================
 :game_switch_status
-chcp 437 > nul
 
 set "gameFlagFile=%~dp0utils\game_filter.enabled"
 
@@ -1021,7 +1000,6 @@ exit /b
 
 
 :game_switch
-chcp 437 > nul
 cls
 
 if not exist "%gameFlagFile%" (
@@ -1040,7 +1018,6 @@ goto menu
 
 :: CHECK UPDATES SWITCH =================
 :check_updates_switch_status
-chcp 437 > nul
 
 set "checkUpdatesFlag=%~dp0utils\check_updates.enabled"
 
@@ -1053,7 +1030,6 @@ exit /b
 
 
 :check_updates_switch
-chcp 437 > nul
 cls
 
 if not exist "%checkUpdatesFlag%" (
@@ -1070,7 +1046,6 @@ goto menu
 
 :: IPSET SWITCH =======================
 :ipset_switch_status
-chcp 437 > nul
 
 set "listFile=%~dp0lists\ipset-all.txt"
 for /f %%i in ('type "%listFile%" 2^>nul ^| find /c /v ""') do set "lineCount=%%i"
@@ -1089,7 +1064,6 @@ exit /b
 
 
 :ipset_switch
-chcp 437 > nul
 cls
 
 set "listFile=%~dp0lists\ipset-all.txt"
@@ -1136,7 +1110,6 @@ goto menu
 
 :: IPSET UPDATE =======================
 :ipset_update
-chcp 437 > nul
 cls
 
 set "listFile=%~dp0lists\ipset-all.txt"
@@ -1164,7 +1137,6 @@ goto menu
 
 :: RUN TESTS =============================
 :run_tests
-chcp 65001 >nul
 cls
 
 powershell -NoProfile -Command "if ($PSVersionTable -and $PSVersionTable.PSVersion -and $PSVersionTable.PSVersion.Major -ge 2) { exit 0 } else { exit 1 }" >nul 2>&1
@@ -1183,10 +1155,94 @@ pause
 goto menu
 
 
+:: ========== NEW YEAR DECOR ==========
+
+:xmas_snow
+powershell -Command "$s=@('*','.','o','+'); $line=''; for($i=0;$i -lt 80;$i++){ $line += $s | Get-Random }; Write-Host $line -ForegroundColor White; Write-Host $line -ForegroundColor Red"
+exit /b
+
+:xmas_garland
+powershell -Command "$c=@('Red','White','Red','White','Red','White','Red','White','Red','White'); foreach($col in $c){ Write-Host 'o' -NoNewline -ForegroundColor $col }; Write-Host ''"
+exit /b
+
+:xmas_version
+powershell -Command "Write-Host '        Merry Christmas  ^&  Happy New Year!' -ForegroundColor Red"
+powershell -Command "Write-Host ('              Version: ' + '%LOCAL_VERSION%' + '   *   *   *') -ForegroundColor White"
+exit /b
+
+:xmas_warning
+powershell -Command "Write-Host '   [!] Some extra functions (14, 16, 17, 18) can be bugged.' -ForegroundColor Yellow"
+powershell -Command "Write-Host '       Manually: utils\FLC\FLC.bat ^| source_opener.bat ^| RobloxThumbnailFixer.bat ^| utils\configsEditor.bat' -ForegroundColor White"
+exit /b
+
+
+:: ========== NEW YEAR MIDNIGHT TRIGGER ==========
+
+:newyear_midnight_check
+if not exist "%~dp0source\happynewyear.mp3" exit /b
+if exist "%~dp0utils\.ny_played" exit /b
+
+:: Получаем текущие дату и время (не зависит от локали)
+for /f %%D in ('powershell -NoProfile -Command "Get-Date -Format dd"') do set "cur_day=%%D"
+for /f %%M in ('powershell -NoProfile -Command "Get-Date -Format MM"') do set "cur_month=%%M"
+for /f %%H in ('powershell -NoProfile -Command "Get-Date -Format HH"') do set "cur_hour=%%H"
+
+:: Убираем ведущие нули для числового сравнения
+set /a cur_day=%cur_day%
+set /a cur_month=%cur_month%
+set /a cur_hour=%cur_hour%
+
+:: 31 декабря, с 18:00 и до конца дня
+if %cur_month%==12 if %cur_day%==31 if %cur_hour% GEQ 18 (
+    call :newyear_greeting
+    if not exist "%~dp0utils" mkdir "%~dp0utils"
+    >"%~dp0utils\.ny_played" echo played
+    exit /b
+)
+
+:: 1 января, с 00:00 до 06:00
+if %cur_month%==1 if %cur_day%==1 if %cur_hour% LSS 6 (
+    call :newyear_greeting
+    if not exist "%~dp0utils" mkdir "%~dp0utils"
+    >"%~dp0utils\.ny_played" echo played
+    exit /b
+)
+
+exit /b
+
+
+:newyear_greeting
+cls
+color 0c
+
+call :xmas_snow
+call :xmas_garland
+echo.
+echo   ================================================================
+echo.
+echo        *  *  *   H A P P Y   N E W   Y E A R !   *  *  *
+echo.
+echo   ================================================================
+echo.
+echo        Thanks for being with us!
+echo        Wish your ping was low and Youtube loaded fast
+echo        and your Discord always connecting successfuly.
+echo.
+echo        ZOV ZAPRET wishes you a Happy New Year!
+echo        Happy new year! Happy 2027!
+echo.
+echo   ================================================================
+echo.
+echo        Press any key to continue to the menu...
+echo.
+pause >nul
+exit /b
+
+
 :: Utility functions
 
 :PrintGreen
-powershell -Command "Write-Host \"%~1\" -ForegroundColor Green"
+powershell -Command "Write-Host \"%~1\" -ForegroundColor Red"
 exit /b
 
 :PrintRed
@@ -1194,7 +1250,7 @@ powershell -Command "Write-Host \"%~1\" -ForegroundColor Red"
 exit /b
 
 :PrintYellow
-powershell -Command "Write-Host \"%~1\" -ForegroundColor Yellow"
+powershell -Command "Write-Host \"%~1\" -ForegroundColor White"
 exit /b
 
 :check_command
