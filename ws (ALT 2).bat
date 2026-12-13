@@ -1,18 +1,38 @@
 @echo off
 chcp 65001 > nul
 :: 65001 - UTF-8
-color 4
-mode con: cols=80 lines=25
-title ZOV ZAPRET; WORKING ONE
+mode con: cols=90 lines=30
+title ZOV ZAPRET; WORKING ONE (ALT 2)
 cd /d "%~dp0"
+
+:: ========== NEW YEAR BANNER ==========
+call :xmas_snow
+call :xmas_garland
+echo.
+echo   ================================================================
+echo     *  *  *   Z O V   Z A P R E T   -   N E W   Y E A R   *  *  *
+echo   ================================================================
+echo.
+call :xmas_version
+echo.
+echo   ================================================================
+echo.
+
+:: ========== STATUS CHECKS ==========
 call service.bat status_zapret
 call service.bat check_updates
 call service.bat load_game_filter
 echo:
 
+:: ========== START WINWS ==========
 set "BIN=%~dp0bin\"
 set "LISTS=%~dp0lists\"
 cd /d %BIN%
+
+call :xmas_garland
+echo   Starting bypass...
+call :xmas_garland
+echo.
 
 start "zapret: %~n0" /min "%BIN%winws.exe" --wf-tcp=80,443,2053,2083,2087,2096,8443,%GameFilter% --wf-udp=443,19294-19344,50000-50100,%GameFilter% ^
 --filter-udp=443 --hostlist="%LISTS%list-general.txt" --hostlist-exclude="%LISTS%list-exclude.txt" --ipset-exclude="%LISTS%ipset-exclude.txt" --dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fake-quic="%BIN%quic_initial_www_google_com.bin" --new ^
@@ -23,3 +43,31 @@ start "zapret: %~n0" /min "%BIN%winws.exe" --wf-tcp=80,443,2053,2083,2087,2096,8
 --filter-udp=443 --ipset="%LISTS%ipset-all.txt" --hostlist-exclude="%LISTS%list-exclude.txt" --ipset-exclude="%LISTS%ipset-exclude.txt" --dpi-desync=fake --dpi-desync-repeats=6 --dpi-desync-fake-quic="%BIN%quic_initial_www_google_com.bin" --new ^
 --filter-tcp=80,443,%GameFilter% --ipset="%LISTS%ipset-all.txt" --hostlist-exclude="%LISTS%list-exclude.txt" --ipset-exclude="%LISTS%ipset-exclude.txt" --dpi-desync=hostfakesplit --dpi-desync-repeats=4 --dpi-desync-fooling=ts --dpi-desync-hostfakesplit-mod=host=ozon.ru --new ^
 --filter-udp=%GameFilter% --ipset="%LISTS%ipset-all.txt" --ipset-exclude="%LISTS%ipset-exclude.txt" --dpi-desync=fake --dpi-desync-autottl=2 --dpi-desync-repeats=12 --dpi-desync-any-protocol=1 --dpi-desync-fake-unknown-udp="%BIN%quic_initial_www_google_com.bin" --dpi-desync-cutoff=n2
+
+:: ========== FOOTER ==========
+echo.
+call :xmas_snow
+call :xmas_garland
+pause >nul
+exit /b
+
+
+:: ========== NEW YEAR DECOR ==========
+
+:xmas_snow
+powershell -Command "$s=@('*','.','o','+'); $line=''; for($i=0;$i -lt 80;$i++){ $line += $s | Get-Random }; Write-Host $line -ForegroundColor White; Write-Host $line -ForegroundColor Red"
+exit /b
+
+:xmas_garland
+powershell -Command "$c=@('Red','White','Red','White','Red','White','Red','White','Red','White'); foreach($col in $c){ Write-Host 'o' -NoNewline -ForegroundColor $col }; Write-Host ''"
+exit /b
+
+:xmas_version
+powershell -Command "Write-Host '        Merry Christmas  ^&  Happy New Year!' -ForegroundColor Red"
+powershell -Command "Write-Host '              ZOV ZAPRET *   *   *' -ForegroundColor White"
+exit /b
+
+:xmas_warning
+powershell -Command "Write-Host '   [!] Keep this window open while the bypass is running.' -ForegroundColor Yellow"
+powershell -Command "Write-Host '       To stop the bypass, close this window or kill winws.exe.' -ForegroundColor White"
+exit /b
