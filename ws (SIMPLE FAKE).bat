@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 > nul
 :: 65001 - UTF-8
-color 4
+color 2
 mode con: cols=80 lines=25
 title ZOV ZAPRET; SIMPLE FAKE
 cd /d "%~dp0"
