@@ -1,15 +1,4 @@
-<svg width="720" height="560" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg">
-  <metadata id="zov-status-config">
-    <row name="ws.bat" status="Работает" color="green"/>
-    <row name="ws (ALT 1)" status="Работает" color="green"/>
-    <row name="ws (ALT 2)" status="Работает" color="green"/>
-    <row name="ws (ALT 3)" status="В планах" color="yellow"/>
-    <row name="service.bat" status="Работает" color="green"/>
-    <row name="FLC" status="Работает в сыром виде" color="yellow"/>
-    <row name="Roblox Thumbnail Fixer" status="Работает" color="green"/>
-    <row name="Source Opener" status="Работает" color="green"/>
-  </metadata>
-
+<svg width="720" height="720" viewBox="0 0 720 720" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1220"/>
@@ -20,6 +9,10 @@
       <stop offset="0%" stop-color="#161f30"/>
       <stop offset="100%" stop-color="#101826"/>
     </linearGradient>
+    <linearGradient id="folderBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a2740"/>
+      <stop offset="100%" stop-color="#13203a"/>
+    </linearGradient>
     <filter id="glow">
       <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
@@ -29,120 +22,142 @@
     </filter>
   </defs>
 
-  <rect width="720" height="560" fill="url(#bg)" rx="14"/>
+  <rect width="720" height="720" fill="url(#bg)" rx="14"/>
 
   <g fill="#ffffff" opacity="0.85">
-    <circle cx="24" cy="-20" r="2"><animate attributeName="cy" values="-20;580;-20" dur="7s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.1s" repeatCount="indefinite"/></circle>
-    <circle cx="92" cy="-15" r="2.4"><animate attributeName="cy" values="-15;580;-15" dur="6s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
-    <circle cx="160" cy="-10" r="2.2"><animate attributeName="cy" values="-10;580;-10" dur="6.8s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.85;0.1" dur="2.7s" repeatCount="indefinite"/></circle>
-    <circle cx="228" cy="-18" r="1.9"><animate attributeName="cy" values="-18;580;-18" dur="7.4s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="296" cy="-12" r="2.3"><animate attributeName="cy" values="-12;580;-12" dur="6.2s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.9s" repeatCount="indefinite"/></circle>
-    <circle cx="364" cy="-22" r="2.1"><animate attributeName="cy" values="-22;580;-22" dur="7.1s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.3s" repeatCount="indefinite"/></circle>
-    <circle cx="432" cy="-30" r="2.5"><animate attributeName="cy" values="-30;580;-30" dur="5.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.95;0.1" dur="1.7s" repeatCount="indefinite"/></circle>
-    <circle cx="500" cy="-26" r="2"><animate attributeName="cy" values="-26;580;-26" dur="7.6s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="568" cy="-34" r="2.3"><animate attributeName="cy" values="-34;580;-34" dur="6.5s" begin="2.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.8s" repeatCount="indefinite"/></circle>
-    <circle cx="636" cy="-10" r="1.9"><animate attributeName="cy" values="-10;580;-10" dur="7.2s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.1s" repeatCount="indefinite"/></circle>
-    <circle cx="704" cy="-18" r="2.1"><animate attributeName="cy" values="-18;580;-18" dur="6.9s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.95;0.1" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="24" cy="-20" r="2"><animate attributeName="cy" values="-20;740;-20" dur="7s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="92" cy="-15" r="2.4"><animate attributeName="cy" values="-15;740;-15" dur="6s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="160" cy="-10" r="2.2"><animate attributeName="cy" values="-10;740;-10" dur="6.8s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.85;0.1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="228" cy="-18" r="1.9"><animate attributeName="cy" values="-18;740;-18" dur="7.4s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="296" cy="-12" r="2.3"><animate attributeName="cy" values="-12;740;-12" dur="6.2s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="364" cy="-22" r="2.1"><animate attributeName="cy" values="-22;740;-22" dur="7.1s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="432" cy="-30" r="2.5"><animate attributeName="cy" values="-30;740;-30" dur="5.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.95;0.1" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="-26" r="2"><animate attributeName="cy" values="-26;740;-26" dur="7.6s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="568" cy="-34" r="2.3"><animate attributeName="cy" values="-34;740;-34" dur="6.5s" begin="2.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="636" cy="-10" r="1.9"><animate attributeName="cy" values="-10;740;-10" dur="7.2s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="704" cy="-18" r="2.1"><animate attributeName="cy" values="-18;740;-18" dur="6.9s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.95;0.1" dur="2s" repeatCount="indefinite"/></circle>
   </g>
 
   <g opacity="0.10">
-    <path d="M0 70 H720 M0 140 H720 M0 210 H720 M0 280 H720 M0 350 H720 M0 420 H720 M0 490 H720" stroke="#58a6ff" stroke-width="0.6">
+    <path d="M0 70 H720 M0 140 H720 M0 210 H720 M0 280 H720 M0 350 H720 M0 420 H720 M0 490 H720 M0 560 H720 M0 630 H720 M0 700 H720" stroke="#58a6ff" stroke-width="0.6">
       <animate attributeName="opacity" values="0.1;0.4;0.1" dur="5s" repeatCount="indefinite"/>
     </path>
   </g>
 
   <g filter="url(#glow)">
-    <text x="360" y="60" text-anchor="middle" fill="#dbeafe" font-family="Segoe UI, sans-serif" font-size="30" font-weight="bold" letter-spacing="3">
+    <text x="360" y="56" text-anchor="middle" fill="#dbeafe" font-family="Segoe UI, sans-serif" font-size="30" font-weight="bold" letter-spacing="3">
       ZOV ZAPRET
       <animate attributeName="fill" values="#dbeafe;#58a6ff;#dbeafe" dur="6s" repeatCount="indefinite"/>
     </text>
   </g>
 
-  <text x="360" y="88" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="12" letter-spacing="1.2">
-    НОВОГОДНИЙ СТАТУС СТРАТЕГИЙ
+  <text x="360" y="84" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="12" letter-spacing="1.2">
+    СТРУКТУРА РЕПОЗИТОРИЯ И СТАТУСЫ
     <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
   </text>
 
+  <text x="70" y="116" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.5">ПАПКИ</text>
+
   <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="120" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a">
+    <rect x="70" y="126" width="580" height="38" rx="8" fill="url(#folderBg)" stroke="#25344a"/>
+    <text x="88" y="150" fill="#58a6ff">›</text>
+    <path d="M104 142 L112 142 L114 146 L128 146 L128 156 L104 156 Z" fill="#58a6ff" opacity="0.9"/>
+    <text x="138" y="151" fill="#c9d1d9" font-weight="bold">.service</text>
+    <circle cx="540" cy="145" r="5" fill="green"><animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/></circle>
+    <text x="556" y="150" fill="green">Работает</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="170" width="580" height="38" rx="8" fill="url(#folderBg)" stroke="#25344a"/>
+    <text x="88" y="194" fill="#58a6ff">›</text>
+    <path d="M104 186 L112 186 L114 190 L128 190 L128 200 L104 200 Z" fill="#58a6ff" opacity="0.9"/>
+    <text x="138" y="195" fill="#c9d1d9" font-weight="bold">bin</text>
+    <circle cx="540" cy="189" r="5" fill="green"/><text x="556" y="194" fill="green">Работает</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="214" width="580" height="38" rx="8" fill="url(#folderBg)" stroke="#25344a"/>
+    <text x="88" y="238" fill="#58a6ff">›</text>
+    <path d="M104 230 L112 230 L114 234 L128 234 L128 244 L104 244 Z" fill="#58a6ff" opacity="0.9"/>
+    <text x="138" y="239" fill="#c9d1d9" font-weight="bold">lists</text>
+    <circle cx="540" cy="233" r="5" fill="blue"/><text x="556" y="238" fill="blue">Загружено</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="258" width="580" height="38" rx="8" fill="url(#folderBg)" stroke="#25344a"/>
+    <text x="88" y="282" fill="#58a6ff">›</text>
+    <path d="M104 274 L112 274 L114 278 L128 278 L128 288 L104 288 Z" fill="#58a6ff" opacity="0.9"/>
+    <text x="138" y="283" fill="#c9d1d9" font-weight="bold">source</text>
+    <circle cx="540" cy="277" r="5" fill="green"/><text x="556" y="282" fill="green">Открыт</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="302" width="580" height="38" rx="8" fill="url(#folderBg)" stroke="#25344a"/>
+    <text x="88" y="326" fill="#58a6ff">›</text>
+    <path d="M104 318 L112 318 L114 322 L128 322 L128 332 L104 332 Z" fill="#58a6ff" opacity="0.9"/>
+    <text x="138" y="327" fill="#c9d1d9" font-weight="bold">utils</text>
+    <circle cx="540" cy="321" r="5" fill="green"/><text x="556" y="326" fill="green">Работает</text>
+  </g>
+
+  <text x="70" y="368" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="1.5">ФАЙЛЫ И ФУНКЦИИ</text>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="378" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="400" fill="#c9d1d9">service.bat</text>
+    <circle cx="540" cy="395" r="5" fill="green"><animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/></circle>
+    <text x="556" y="400" fill="green">Работает</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="416" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="438" fill="#c9d1d9">serviceold.bat</text>
+    <circle cx="540" cy="433" r="5" fill="yellow"/><text x="556" y="438" fill="yellow">Устаревший</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="454" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="476" fill="#c9d1d9">RobloxThumbnailFixer.bat</text>
+    <circle cx="540" cy="471" r="5" fill="green"/><text x="556" y="476" fill="green">Работает</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="492" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="514" fill="#c9d1d9">source_opener.bat</text>
+    <circle cx="540" cy="509" r="5" fill="green"/><text x="556" y="514" fill="green">Работает</text>
+  </g>
+
+  <g font-family="Consolas, monospace" font-size="13">
+    <rect x="70" y="530" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a">
       <animate attributeName="stroke" values="#25344a;#58a6ff;#25344a" dur="3s" repeatCount="indefinite"/>
     </rect>
-    <text x="92" y="143" fill="#c9d1d9">ws.bat</text>
-    <circle cx="540" cy="138" r="5" fill="green">
-      <animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="1;0.5;1" dur="1.5s" repeatCount="indefinite"/>
-    </circle>
-    <text x="556" y="143" fill="green">Работает</text>
+    <text x="92" y="552" fill="#c9d1d9">ws.bat</text>
+    <circle cx="540" cy="547" r="5" fill="green"><animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/></circle>
+    <text x="556" y="552" fill="green">Работает</text>
   </g>
 
   <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="164" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
-    <text x="92" y="187" fill="#c9d1d9">ws (ALT 1)</text>
-    <circle cx="540" cy="182" r="5" fill="green">
-      <animate attributeName="r" values="5;4;5" dur="1.7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.7s" repeatCount="indefinite"/>
-    </circle>
-    <text x="556" y="187" fill="green">Работает</text>
+    <rect x="70" y="568" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="590" fill="#c9d1d9">ws (ALT 1).bat</text>
+    <circle cx="540" cy="585" r="5" fill="green"/><text x="556" y="590" fill="green">Работает</text>
   </g>
 
   <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="208" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
-    <text x="92" y="231" fill="#c9d1d9">ws (ALT 2)</text>
-    <circle cx="540" cy="226" r="5" fill="blue"/>
-    <text x="556" y="231" fill="blue">Работает</text>
+    <rect x="70" y="606" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="628" fill="#c9d1d9">ws (ALT 2).bat</text>
+    <circle cx="540" cy="623" r="5" fill="blue"/><text x="556" y="628" fill="blue">Работает</text>
   </g>
 
   <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="252" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#3a2327"/>
-    <text x="92" y="275" fill="#c9d1d9">ws (ALT 3)</text>
-    <circle cx="540" cy="270" r="5" fill="red">
-      <animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="556" y="275" fill="red">Не работает</text>
+    <rect x="70" y="644" width="580" height="34" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
+    <text x="92" y="666" fill="#c9d1d9">ws (SIMPLE FAKE).bat</text>
+    <circle cx="540" cy="661" r="5" fill="purple"/><text x="556" y="666" fill="purple">Тест</text>
   </g>
 
   <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="296" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a">
-      <animate attributeName="stroke" values="#25344a;#3fb950;#25344a" dur="3.5s" repeatCount="indefinite"/>
-    </rect>
-    <text x="92" y="319" fill="#c9d1d9">service.bat</text>
-    <circle cx="540" cy="314" r="5" fill="green">
-      <animate attributeName="r" values="4;6;4" dur="1.9s" repeatCount="indefinite"/>
-    </circle>
-    <text x="556" y="319" fill="green">Работает</text>
+    <rect x="70" y="682" width="580" height="24" rx="6" fill="#121a29" stroke="#25344a" stroke-dasharray="4 3"/>
+    <text x="92" y="698" fill="#8b949e">zov-zapret.svg</text>
+    <text x="556" y="698" fill="#58a6ff">Анимация</text>
   </g>
 
-  <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="340" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
-    <text x="92" y="363" fill="#c9d1d9">FLC</text>
-    <circle cx="540" cy="358" r="5" fill="yellow"/>
-    <text x="556" y="363" fill="yellow">Сырое</text>
-  </g>
-
-  <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="384" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
-    <text x="92" y="407" fill="#c9d1d9">Roblox Fixer</text>
-    <circle cx="540" cy="402" r="5" fill="green"/>
-    <text x="556" y="407" fill="green">Работает</text>
-  </g>
-
-  <g font-family="Consolas, monospace" font-size="13">
-    <rect x="70" y="428" width="580" height="36" rx="8" fill="url(#rowBg)" stroke="#25344a"/>
-    <text x="92" y="451" fill="#c9d1d9">VDV Panel</text>
-    <circle cx="540" cy="446" r="5" fill="purple"/>
-    <text x="556" y="451" fill="purple">Привет!</text>
-  </g>
-
-  <g opacity="0.5">
-    <text x="70" y="496" fill="#58a6ff" font-family="Consolas, monospace" font-size="11">
-      > winws.exe
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
-    </text>
-    <text x="650" y="496" text-anchor="end" fill="#3fb950" font-family="Consolas, monospace" font-size="11">
-      PING OK
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.5s" repeatCount="indefinite"/>
-    </text>
-  </g>
-
-  <rect x="0" y="0" width="720" height="560" fill="none" stroke="#25344a" stroke-width="2" rx="14"/>
+  <rect x="0" y="0" width="720" height="720" fill="none" stroke="#25344a" stroke-width="2" rx="14"/>
 </svg>
