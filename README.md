@@ -10,7 +10,7 @@
 ## СТАТУС
 
 <div align="center">
-  <img src="zov-zapret.svg" width="600" alt="Zov Zapret status">
+  <img src="status.svg" width="600" alt="Zov Zapret status">
 </div>
 
 ---
