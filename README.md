@@ -1,6 +1,7 @@
 # Zov Zapret
 
 **ПРОЧИТАЙ ПОЛНОСТЬЮ, ТУТ ЕСТЬ ОТВЕТЫ НА 90% ВОПРОСОВ**
+> **Пролистай вниз для README.md**
 
 [![GitHub](https://img.shields.io/badge/GitHub-weenkom4ik2-181717?style=for-the-badge&logo=github)](https://github.com/weenkom4ik2/)
 [![Repo](https://img.shields.io/badge/Repo-zov--zapret-2ea44f?style=for-the-badge&logo=github)](https://github.com/weenkom4ik2/zov-zapret)
@@ -10,10 +11,20 @@
 ## СТАТУС
 
 <div align="center">
-  <img src="status.svg" width="600" alt="Zov Zapret status">
+  <img src="status.svg" width="600" alt="Статус Zov Zapret">
 </div>
 
 ---
+
+## README
+<div align="center">
+  <img src="readme.svg" width="900" alt="README Zov Zapret">
+</div>
+
+# Текстовая версия
+> [!CAUTION]
+> Тут ссылки на сканы антивирусов!
+--- 
 
 ## Что это такое
 
@@ -76,7 +87,7 @@ Zov Zapret это сборка на основе Zapret от Flowseal. Она о
 
 Данные не собираются и никуда не передаются. Все файлы лежат в открытом доступе, каждый может их просканировать.
 
-Сканы:
+Сканы (жми):
 
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/123b01d7bd08c114a4d4c6951432f6033536721d901ce1b5417f8e578f8dc679?nocache=1)
 [![Kaspersky](https://img.shields.io/badge/Kaspersky-00A88E?style=for-the-badge&logo=kaspersky&logoColor=white)](https://opentip.kaspersky.com/123B01D7BD08C114A4D4C6951432F6033536721D901CE1B5417F8E578F8DC679/results?tab=upload)
