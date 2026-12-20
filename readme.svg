@@ -1,0 +1,198 @@
+<svg width="900" height="1540" viewBox="0 0 900 1540" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070e1a"/>
+      <stop offset="50%" stop-color="#0d1b2e"/>
+      <stop offset="100%" stop-color="#080e17"/>
+    </linearGradient>
+    <linearGradient id="rowBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#142236"/>
+      <stop offset="100%" stop-color="#0e1828"/>
+    </linearGradient>
+    <linearGradient id="xmas" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4b4b"/>
+      <stop offset="35%" stop-color="#ffd166"/>
+      <stop offset="70%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1540" fill="url(#bg)" rx="14"/>
+
+  <!-- ГИРЛЯНДА -->
+  <path d="M0 18 Q 90 44 180 18 T 360 18 T 540 18 T 720 18 T 900 18" fill="none" stroke="#1e2d45" stroke-width="2"/>
+  <g filter="url(#glow)">
+    <circle cx="90" cy="31" r="4.5" fill="#ff4b4b"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="18" r="4.5" fill="#ffd166"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="270" cy="31" r="4.5" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="18" r="4.5" fill="#58a6ff"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="31" r="4.5" fill="#ff4b4b"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="18" r="4.5" fill="#ffd166"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="630" cy="31" r="4.5" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.7s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="18" r="4.5" fill="#58a6ff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="810" cy="31" r="4.5" fill="#ff4b4b"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- СНЕГ (ПЛОТНЫЙ) -->
+  <g fill="#ffffff" opacity="0.85">
+    <circle cx="30" cy="-20" r="2"><animate attributeName="cy" values="-20;1560;-20" dur="7s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="85" cy="-15" r="2.5"><animate attributeName="cy" values="-15;1560;-15" dur="6s" begin="1.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="-10" r="2.2"><animate attributeName="cy" values="-10;1560;-10" dur="6.8s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.85;0.1" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="195" cy="-18" r="1.9"><animate attributeName="cy" values="-18;1560;-18" dur="7.4s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="-12" r="2.3"><animate attributeName="cy" values="-12;1560;-12" dur="6.2s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="305" cy="-22" r="2.1"><animate attributeName="cy" values="-22;1560;-22" dur="7.1s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.3s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="-30" r="2.5"><animate attributeName="cy" values="-30;1560;-30" dur="5.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.95;0.1" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="415" cy="-26" r="2"><animate attributeName="cy" values="-26;1560;-26" dur="7.6s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="470" cy="-34" r="2.3"><animate attributeName="cy" values="-34;1560;-34" dur="6.5s" begin="2.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="525" cy="-10" r="1.9"><animate attributeName="cy" values="-10;1560;-10" dur="7.2s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="580" cy="-18" r="2.1"><animate attributeName="cy" values="-18;1560;-18" dur="6.9s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;0.95;0.1" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="635" cy="-24" r="2.2"><animate attributeName="cy" values="-24;1560;-24" dur="6.4s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="690" cy="-16" r="2"><animate attributeName="cy" values="-16;1560;-16" dur="7.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="745" cy="-28" r="2.4"><animate attributeName="cy" values="-28;1560;-28" dur="5.9s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.1;1;0.1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="-14" r="1.8"><animate attributeName="cy" values="-14;1560;-14" dur="7.3s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="855" cy="-22" r="2.2"><animate attributeName="cy" values="-22;1560;-22" dur="6.1s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- ЗАГОЛОВОК -->
+  <g filter="url(#glow)">
+    <text x="450" y="62" text-anchor="middle" fill="url(#xmas)" font-family="Segoe UI, sans-serif" font-size="34" font-weight="bold" letter-spacing="4">
+      ZOV ZAPRET
+    </text>
+  </g>
+  <text x="450" y="88" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="12" letter-spacing="1.4">
+    ПРОЧИТАЙ ПОЛНОСТЬЮ, ТУТ ЕСТЬ ОТВЕТЫ НА 90% ВОПРОСОВ
+  </text>
+
+  <!-- РАМКА README -->
+  <rect x="35" y="112" width="830" height="1388" rx="12" fill="#0b1320" stroke="#253850" stroke-width="1.5"/>
+
+  <rect x="35" y="112" width="830" height="36" rx="12" fill="#121b2b"/>
+  <rect x="35" y="136" width="830" height="12" fill="#121b2b"/>
+  <circle cx="55" cy="130" r="5" fill="#ff4b4b"/>
+  <circle cx="71" cy="130" r="5" fill="#ffd166"/>
+  <circle cx="87" cy="130" r="5" fill="#3fb950"/>
+  <text x="105" y="134" fill="#8b949e" font-family="Consolas, monospace" font-size="11">README.md</text>
+
+  <!-- ЧТО ЭТО ТАКОЕ -->
+  <text x="62" y="178" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Что это такое</text>
+  <text x="62" y="202" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Zov Zapret это сборка на основе Zapret от Flowseal. Обходит замедление и блокировки YouTube,</text>
+  <text x="62" y="220" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Discord и других сервисов на Windows. Внутри лежат готовые стратегии, меню доп. функций и тулы.</text>
+
+  <rect x="62" y="236" width="776" height="44" rx="7" fill="#1f1619" stroke="#4a2b31"/>
+  <text x="78" y="255" fill="#ff6b6b" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">⚠ Zapret не даёт FPS буст сам по себе</text>
+  <text x="78" y="271" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11.5">Убирает задержки и потери пакетов. Если слабое железо, Zapret не ускорит.</text>
+
+  <!-- ДЛЯ КОГО ЭТО -->
+  <text x="62" y="310" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Для кого это</text>
+  <text x="62" y="334" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Проект рассчитан на русских пользователей, иногда на английских. В основном для тех, у кого режут</text>
+  <text x="62" y="352" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">YouTube, Discord и игры.</text>
+
+  <!-- КАК ИСПОЛЬЗОВАТЬ -->
+  <text x="62" y="386" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Как использовать</text>
+  <text x="62" y="410" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Открываешь папку, запускаешь ws.bat. Если пишет, что zapret уже запущен, проверь интернет и посмотри</text>
+  <text x="62" y="428" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">в трее, не висит ли winws.exe в процессах. Если ws.bat не подходит, запускай service.bat.</text>
+
+  <!-- SERVICE.BAT -->
+  <text x="62" y="462" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="15" font-weight="bold">service.bat — дополнительные функции</text>
+
+  <rect x="62" y="474" width="776" height="26" rx="5" fill="url(#rowBg)"/>
+  <text x="76" y="491" fill="#e6edf3" font-family="Consolas, monospace" font-size="11.5">13. Credits</text>
+  <text x="270" y="491" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Список проектов участников</text>
+
+  <rect x="62" y="504" width="776" height="26" rx="5" fill="url(#rowBg)"/>
+  <text x="76" y="521" fill="#e6edf3" font-family="Consolas, monospace" font-size="11.5">14. FLC (Fast Language Changer)</text>
+  <text x="270" y="521" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Сырая смена региона, тестировалась пару раз</text>
+
+  <rect x="62" y="534" width="776" height="26" rx="5" fill="url(#rowBg)"/>
+  <text x="76" y="551" fill="#e6edf3" font-family="Consolas, monospace" font-size="11.5">15. Source Opener</text>
+  <text x="270" y="551" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Открывает исходный код проекта</text>
+
+  <rect x="62" y="564" width="776" height="26" rx="5" fill="url(#rowBg)"/>
+  <text x="76" y="581" fill="#e6edf3" font-family="Consolas, monospace" font-size="11.5">16. Roblox Thumbnail Fixer Tool</text>
+  <text x="270" y="581" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Чинит картинки и ассеты в Roblox</text>
+
+  <rect x="62" y="594" width="776" height="26" rx="5" fill="url(#rowBg)"/>
+  <text x="76" y="611" fill="#e6edf3" font-family="Consolas, monospace" font-size="11.5">17. VDV Panel</text>
+  <text x="270" y="611" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">ВДВ с неба привет!</text>
+
+  <rect x="62" y="624" width="776" height="26" rx="5" fill="url(#rowBg)"/>
+  <text x="76" y="641" fill="#e6edf3" font-family="Consolas, monospace" font-size="11.5">18. Configs Editor</text>
+  <text x="270" y="641" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Редактор конфигов, поделись с друзьями</text>
+
+  <!-- КАК СКАЧАТЬ -->
+  <text x="62" y="680" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Как скачать</text>
+  <text x="62" y="704" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Справа на странице репозитория плашка Releases. Нажимаешь на последнюю (Latest) и скачиваешь</text>
+  <text x="62" y="722" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">zov-zapret.zip или zov-zapret.7z.</text>
+
+  <!-- ЕСЛИ НЕ РАБОТАЕТ -->
+  <text x="62" y="756" fill="#ff6b6b" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Если не работает</text>
+
+  <text x="62" y="780" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">YouTube грузится, но видео крутится вечно</text>
+  <text x="62" y="796" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Мешает QUIC. Попробуй ALT варианты или отключи QUIC в браузере.</text>
+
+  <text x="62" y="818" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">Discord без звука или не грузятся картинки</text>
+  <text x="62" y="834" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Смени стратегию на один из ALT вариантов.</text>
+
+  <text x="62" y="856" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">Ничего не грузится вообще</text>
+  <text x="62" y="872" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Проверь winws.exe в диспетчере. Запусти ws.bat от имени администратора.</text>
+
+  <text x="62" y="894" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">Пишет «zapret уже запущен»</text>
+  <text x="62" y="910" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Процесс висит. Закрой winws.exe в диспетчере и запусти заново.</text>
+
+  <text x="62" y="932" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">Антивирус удалил файл</text>
+  <text x="62" y="948" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Это нормально для таких утилит. Подробности ниже.</text>
+
+  <!-- БЕЗОПАСНОСТЬ -->
+  <text x="62" y="986" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Безопасность</text>
+  <text x="62" y="1010" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Данные не собираются и никуда не передаются. Все файлы в открытом доступе, можно просканировать.</text>
+  <text x="62" y="1028" fill="#58a6ff" font-family="Segoe UI, sans-serif" font-size="11.5">Сканы: VirusTotal  |  Kaspersky OpenTip</text>
+
+  <rect x="62" y="1042" width="776" height="44" rx="7" fill="#1f1912" stroke="#4d3a1d"/>
+  <text x="78" y="1061" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">CAUTION: WinDivert может вызвать реакцию антивируса</text>
+  <text x="78" y="1077" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11.5">Без него zapret не работает. Драйвер WinDivert64.sys подписан, вирусом не является.</text>
+
+  <rect x="62" y="1092" width="776" height="44" rx="7" fill="#121e18" stroke="#244a32"/>
+  <text x="78" y="1111" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold">IMPORTANT: Если антивирус удаляет winws.exe или WinDivert64.sys</text>
+  <text x="78" y="1127" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11.5">Добавь папку в исключения антивируса. Полностью отключать защиту не надо.</text>
+
+  <!-- КРЕДИТЫ -->
+  <text x="62" y="1166" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Кредиты</text>
+  <text x="62" y="1190" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Основной Zapret сделан разработчиком Flowseal, ему большое спасибо.</text>
+  <text x="62" y="1208" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">github.com/Flowseal/zapret-discord-youtube</text>
+  <text x="62" y="1228" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Zov Zapret это форк. Просим добавлять папку в исключения, а не отключать антивирус.</text>
+
+  <!-- ДРУГАЯ ИНФОРМАЦИЯ -->
+  <text x="62" y="1262" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Другая информация</text>
+  <text x="62" y="1286" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Проект сделан не для заработка, а чтобы всё работало и игралось нормально.</text>
+
+  <text x="62" y="1314" fill="#ffd166" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold">FLC</text>
+  <text x="62" y="1332" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12">Отдельный проект на Batch, встроен в Zov Zapret в файле service.bat.</text>
+
+  <!-- ФИНАЛЬНОЕ СЛОВО -->
+  <text x="62" y="1366" fill="#7ee787" font-family="Segoe UI, sans-serif" font-size="17" font-weight="bold">Финальное слово</text>
+  <text x="62" y="1390" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="12.5">Если сборка помогла, закинь звёздочку на GitHub. Если нет, открой issue, разберёмся.</text>
+  <text x="62" y="1410" fill="#3fb950" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="bold">Удачи и стабильного пинга.</text>
+
+  <!-- НИЖНЯЯ ГИРЛЯНДА -->
+  <path d="M0 1522 Q 90 1496 180 1522 T 360 1522 T 540 1522 T 720 1522 T 900 1522" fill="none" stroke="#1e2d45" stroke-width="2"/>
+  <g filter="url(#glow)">
+    <circle cx="90" cy="1509" r="4" fill="#ff4b4b"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="1522" r="4" fill="#ffd166"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="270" cy="1509" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="1522" r="4" fill="#58a6ff"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="1509" r="4" fill="#ff4b4b"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="540" cy="1522" r="4" fill="#ffd166"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="630" cy="1509" r="4" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.7s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="1522" r="4" fill="#58a6ff"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="810" cy="1509" r="4" fill="#ff4b4b"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <rect x="0" y="0" width="900" height="1540" fill="none" stroke="#253850" stroke-width="2" rx="14"/>
+</svg>
